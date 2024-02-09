@@ -15,7 +15,7 @@
 - DONE, upload screenshots
 
 ## PinePhonePro
-![20240210_06h32m59s_grim](https://github.com/mbohun/console-client/assets/1772897/3977e340-34b6-40a3-92b8-d632cc00c171)
+![20240210_06h32m59s_grim_s](https://github.com/mbohun/console-client/assets/1772897/b626bb14-5e2e-4c1f-b84e-75c719a6694f)
 
 BUILD INSTRUCTIONS:
 
