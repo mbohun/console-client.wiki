@@ -15,7 +15,18 @@
 - DONE, upload screenshots
 
 ## PinePhonePro
-- DONE, upload screenshots
+![20240210_06h32m59s_grim](https://github.com/mbohun/console-client/assets/1772897/3977e340-34b6-40a3-92b8-d632cc00c171)
+
+BUILD INSTRUCTIONS:
+
+This step is distro specific, if the `fuse` kernel module is not loaded on startup add it there; my PinePhonePro runs postmarketOS (Alpine linux based distro, so i just need to add `fuse` to `/etc/modules`:   
+```
+/home/user # echo "fuse" >> /etc/modules
+/home/user # cat /etc/modules
+af_packet
+ipv6
+fuse
+```
 
 ## PinePhone1.2b
 - DONE, upload screenshots
