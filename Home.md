@@ -55,6 +55,7 @@ pinephonepro-phosh:~$
 ```
 
 SCREENSHOTS:
+
 ![20240210_06h47m24s_grim](https://github.com/mbohun/console-client/assets/1772897/b260b703-128e-4be5-a7a9-cb49db90a35a)
 ![20240210_06h49m54s_grim](https://github.com/mbohun/console-client/assets/1772897/ebc223ed-3b3b-40cd-ace6-02d7cac774ab)
 ![20240210_06h52m22s_grim](https://github.com/mbohun/console-client/assets/1772897/2bed8bbe-4dc9-4f24-8317-bca4965c12f1)
